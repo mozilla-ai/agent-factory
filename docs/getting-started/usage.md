@@ -15,7 +15,7 @@ The server you start makes Agent-Factory's functionalities available via the A2A
 In addition to `host` and `port`, you can also pass the following arguments:
 
 -  `--chat` vs `--nochat`: `chat` mode enables multi-turn conversations, while `nochat` mode is for one-shot tasks (default:
-   `chat`).
+   `nochat`).
 -  `--framework`: The Agent framework to use (default: `tinyagent`).
 -  `--model`: The model ID to use (default: `openai/o3`).
 -  `--log_level`: The logging level (default: `info`).
@@ -85,7 +85,7 @@ Once the container is running, you can access the MinIO console at `http://local
 ## 2) Generate an Agentic Workflow
 
 > [!IMPORTANT]
-> Always run the server in non-chat mode (`--nochat`) when generating agents using the `agent-factory` command.
+> The server runs in non-chat mode (`--nochat`) by default, which is what you want when generating agents using the `agent-factory` command.
 > For multi-turn conversations, see the section on [Multi-Turn Conversations](multi-turn-conversations.md).
 
 Once the server is running, from the project root directory, run the `agent-factory` CLI tool with your desired workflow prompt:
