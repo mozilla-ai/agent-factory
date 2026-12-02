@@ -7,7 +7,7 @@ set -eu
 : "${A2A_SERVER_HOST:=0.0.0.0}"
 : "${A2A_SERVER_PORT:=8080}"
 : "${LOG_LEVEL:=info}"
-: "${CHAT:=1}"
+: "${CHAT:=0}"
 : "${MAX_TURNS:=40}"
 
 # Check if CHAT is set to 1 or 0 and set the chat flag accordingly

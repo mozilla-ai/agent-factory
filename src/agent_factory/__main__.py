@@ -26,7 +26,7 @@ StarletteInstrumentor().instrument()
 
 async def main(
     framework: str = "tinyagent",
-    chat: bool = True,
+    chat: bool = False,
     model: str = "openai/o3",
     max_turns: int = 40,
     host: str = "localhost",
